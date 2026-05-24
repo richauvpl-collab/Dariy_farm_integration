@@ -1,0 +1,9 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Poppins",sans-serif;color:#1B1B1B;background:#F6FFF6;overflow-x:hidden;line-height:1.65}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#eaf6ea}
+::-webkit-scrollbar-thumb{background:linear-gradient(135deg,#2E7D32,#81C784);border-radius:10px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit;transition:.3s}
+section{position:relative}
